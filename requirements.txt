@@ -1,0 +1,2 @@
+# No external Python dependencies required for these example implementations.
+# Run the scripts with Python 3.8 or later.
